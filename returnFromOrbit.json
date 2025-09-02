@@ -1,0 +1,344 @@
+[
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            938,
+            541
+        ],
+        "timestamp": 1720225027.525814,
+        "step": 4
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            917,
+            541
+        ],
+        "timestamp": 1720225027.5818148,
+        "step": 5
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            897,
+            541
+        ],
+        "timestamp": 1720225027.6378143,
+        "step": 6
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            874,
+            541
+        ],
+        "timestamp": 1720225027.677814,
+        "step": 7
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            849,
+            541
+        ],
+        "timestamp": 1720225027.709814,
+        "step": 8
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            828,
+            540
+        ],
+        "timestamp": 1720225027.7338142,
+        "step": 9
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            806,
+            539
+        ],
+        "timestamp": 1720225027.7658143,
+        "step": 10
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            786,
+            539
+        ],
+        "timestamp": 1720225027.8298142,
+        "step": 11
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            611,
+            531
+        ],
+        "timestamp": 1720225028.9339297,
+        "step": 21
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            589,
+            529
+        ],
+        "timestamp": 1720225028.9579296,
+        "step": 22
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            564,
+            527
+        ],
+        "timestamp": 1720225028.98993,
+        "step": 23
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            542,
+            526
+        ],
+        "timestamp": 1720225029.9338217,
+        "step": 26
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            520,
+            527
+        ],
+        "timestamp": 1720225029.9898221,
+        "step": 27
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            497,
+            527
+        ],
+        "timestamp": 1720225030.045822,
+        "step": 28
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            477,
+            526
+        ],
+        "timestamp": 1720225030.0778222,
+        "step": 29
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            453,
+            524
+        ],
+        "timestamp": 1720225030.1098223,
+        "step": 30
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            432,
+            523
+        ],
+        "timestamp": 1720225030.1418228,
+        "step": 31
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            410,
+            522
+        ],
+        "timestamp": 1720225030.1738222,
+        "step": 32
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            390,
+            521
+        ],
+        "timestamp": 1720225030.205822,
+        "step": 33
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            368,
+            520
+        ],
+        "timestamp": 1720225030.2378223,
+        "step": 34
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            347,
+            519
+        ],
+        "timestamp": 1720225030.2698221,
+        "step": 35
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            325,
+            519
+        ],
+        "timestamp": 1720225030.3098226,
+        "step": 36
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            304,
+            519
+        ],
+        "timestamp": 1720225030.3738227,
+        "step": 37
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            283,
+            522
+        ],
+        "timestamp": 1720225030.4618227,
+        "step": 38
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            308,
+            524
+        ],
+        "timestamp": 1720225034.8222384,
+        "step": 41
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            334,
+            525
+        ],
+        "timestamp": 1720225034.8462381,
+        "step": 42
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            356,
+            525
+        ],
+        "timestamp": 1720225034.8622382,
+        "step": 43
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            380,
+            525
+        ],
+        "timestamp": 1720225034.8782384,
+        "step": 44
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            404,
+            525
+        ],
+        "timestamp": 1720225034.8942382,
+        "step": 45
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            426,
+            525
+        ],
+        "timestamp": 1720225034.9102383,
+        "step": 46
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            449,
+            525
+        ],
+        "timestamp": 1720225034.9262383,
+        "step": 47
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            520,
+            525
+        ],
+        "timestamp": 1720225034.9502385,
+        "step": 48
+    },
+    {
+        "type": "mouse",
+        "event": "press",
+        "button": "Button.left",
+        "position": [
+            null,
+            null
+        ],
+        "timestamp": 1720225036.8777351,
+        "step": 53
+    },
+    {
+        "type": "mouse",
+        "event": "release",
+        "button": "Button.left",
+        "position": [
+            null,
+            null
+        ],
+        "timestamp": 1720225038.3424604,
+        "step": 54
+    }
+]

@@ -1,0 +1,34 @@
+[
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            1578,
+            909
+        ],
+        "timestamp": 1720233073.697157,
+        "step": 15
+    },
+    {
+        "type": "mouse",
+        "event": "press",
+        "button": "Button.left",
+        "position": [
+            1578,
+            909
+        ],
+        "timestamp": 1720233075.4412892,
+        "step": 106
+    },
+    {
+        "type": "mouse",
+        "event": "release",
+        "button": "Button.left",
+        "position": [
+            1578,
+            909
+        ],
+        "timestamp": 1720233077.5612917,
+        "step": 107
+    }
+]

@@ -1,0 +1,187 @@
+[
+    {
+        "type": "keyboard",
+        "event": "press",
+        "key": "w",
+        "timestamp": 1720224334.093132,
+        "step": 0
+    },
+    {
+        "type": "keyboard",
+        "event": "release",
+        "key": "w",
+        "timestamp": 1720224344.1908991,
+        "duration_microseconds": 1720224344190899.2,
+        "step": 1
+    },
+    {
+        "type": "keyboard",
+        "event": "press",
+        "key": "d",
+        "timestamp": 1720224344.414899,
+        "step": 2
+    },
+    {
+        "type": "keyboard",
+        "event": "release",
+        "key": "d",
+        "timestamp": 1720224345.8529444,
+        "duration_microseconds": 1720224345852944.2,
+        "step": 3
+    },
+    {
+        "type": "keyboard",
+        "event": "press",
+        "key": "w",
+        "timestamp": 1720224345.981207,
+        "step": 4
+    },
+    {
+        "type": "keyboard",
+        "event": "release",
+        "key": "w",
+        "timestamp": 1720224349.4547958,
+        "duration_microseconds": 1720224349454795.8,
+        "step": 5
+    },
+    {
+        "type": "keyboard",
+        "event": "press",
+        "key": "a",
+        "timestamp": 1720224349.621446,
+        "step": 6
+    },
+    {
+        "type": "keyboard",
+        "event": "release",
+        "key": "a",
+        "timestamp": 1720224350.120667,
+        "duration_microseconds": 1720224350120667.0,
+        "step": 7
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            960,
+            null
+        ],
+        "timestamp": 1720224350.9328387,
+        "step": 8
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            842,
+            null
+        ],
+        "timestamp": 1720224351.036839,
+        "step": 13
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            669,
+            null
+        ],
+        "timestamp": 1720224351.116839,
+        "step": 19
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            642,
+            null
+        ],
+        "timestamp": 1720224351.1248388,
+        "step": 20
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            null,
+            607
+        ],
+        "timestamp": 1720224353.1245918,
+        "step": 48
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            null,
+            635
+        ],
+        "timestamp": 1720224353.1485918,
+        "step": 49
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            null,
+            659
+        ],
+        "timestamp": 1720224353.172592,
+        "step": 50
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            null,
+            679
+        ],
+        "timestamp": 1720224353.1965919,
+        "step": 51
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            null,
+            700
+        ],
+        "timestamp": 1720224353.2205927,
+        "step": 52
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            null,
+            721
+        ],
+        "timestamp": 1720224353.2445922,
+        "step": 53
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            null,
+            742
+        ],
+        "timestamp": 1720224353.276592,
+        "step": 54
+    },
+    {
+        "type": "keyboard",
+        "event": "press",
+        "key": "e",
+        "timestamp": 1720224353.889036,
+        "step": 55
+    },
+    {
+        "type": "keyboard",
+        "event": "release",
+        "key": "e",
+        "timestamp": 1720224355.2086048,
+        "duration_microseconds": 1720224355208604.8,
+        "step": 56
+    }
+]

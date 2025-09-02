@@ -1,0 +1,97 @@
+[
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            876,
+            540
+        ],
+        "timestamp": 1720223426.451834,
+        "step": 0
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            580,
+            null
+        ],
+        "timestamp": 1720223426.771834,
+        "step": 10
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            540,
+            null
+        ],
+        "timestamp": 1720223426.771834,
+        "step": 11
+    },
+    {
+        "type": "keyboard",
+        "event": "press",
+        "key": "w",
+        "timestamp": 1720223427.8419955,
+        "step": 12
+    },
+    {
+        "type": "keyboard",
+        "event": "release",
+        "key": "w",
+        "timestamp": 1720223438.4152212,
+        "duration_microseconds": 1720223438215221.2,
+        "step": 13
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            651,
+            null
+        ],
+        "timestamp": 1720223439.0752711,
+        "step": 14
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            759,
+            null
+        ],
+        "timestamp": 1720223439.1396987,
+        "step": 18
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            1249,
+            null
+        ],
+        "timestamp": 1720223439.3319643,
+        "step": 35
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            1546,
+            null
+        ],
+        "timestamp": 1720223439.6355407,
+        "step": 47
+    },
+    {
+        "type": "mouse",
+        "event": "move",
+        "position": [
+            1749,
+            null
+        ],
+        "timestamp": 1720223439.9236228,
+        "step": 56
+    }
+]
